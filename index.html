@@ -1,335 +1,117 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shivam Mittal | World models, robot learning and efficient AI</title>
-<meta name="description" content="Shivam Mittal is an M.S. Computer Science student at UW–Madison working on world models, robot learning and efficient vision-language models. Previously Qualcomm, ZS Associates and Iron Mountain.">
-<link rel="canonical" href="https://msritian.github.io/">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://msritian.github.io/">
-<meta property="og:title" content="Shivam Mittal">
-<meta property="og:description" content="World models, robot learning and efficient vision-language models. M.S. Computer Science, UW–Madison.">
-<meta property="og:image" content="https://msritian.github.io/assets/og-image.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#676c72">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Shivam Mittal",
-  "url": "https://msritian.github.io/",
-  "image": "https://msritian.github.io/assets/shivam-mittal.jpg",
-  "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Wisconsin–Madison"},
-  "alumniOf": {"@type": "CollegeOrUniversity", "name": "M.S. Ramaiah Institute of Technology"},
-  "knowsAbout": ["World models", "Robot learning", "Reinforcement learning", "Vision-language models", "Efficient inference", "3D Gaussian splatting"],
-  "sameAs": ["https://github.com/msritian", "https://www.linkedin.com/in/shivam-mittal-0b916716b/", "https://medium.com/@mittalshivam003"]
-}
-</script>
+  <meta charset="utf-8" />
+  <title>Shivam Mittal — Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Personal site — works and ongoing reading." />
+  <meta name="color-scheme" content="light dark" />
+  <meta property="og:title" content="Shivam Mittal — Portfolio" />
+  <meta property="og:description" content="Works and ongoing reading." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://msritian.github.io" />
+  <meta property="og:image" content="assets/og-image.png" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" as="fetch" href="data/profile.json" crossorigin="anonymous" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-<a class="skip" href="#research">Skip to research</a>
-
-<header class="hero">
-  <div class="wrap">
-    <nav class="nav" aria-label="Main">
-      <a href="#top">Shivam Mittal</a>
-      <a href="#research">Research</a>
-      <a href="#timeline">Experience</a>
-      <a href="assets/Shivam_Mittal_Resume.pdf">Resume</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <div class="hero-grid" id="top">
-      <div>
-        <h1>Shivam Mittal</h1>
-        <p class="lead">I work on world models and robot learning, and on making large vision-language models faster to run. I’m an M.S. Computer Science student at UW–Madison.</p>
-        <p class="now">Last summer I was a machine learning intern in autonomous driving R&amp;D at Qualcomm. Before grad school I spent more than four years building AI products in industry. I graduate in May 2027 and am looking for full-time roles.</p>
-        <div class="actions">
-          <a class="btn solid" href="assets/Shivam_Mittal_Resume.pdf">Resume (PDF)</a>
-          <a class="btn" href="mailto:smittal39@wisc.edu">Email</a>
-          <a class="btn" href="https://github.com/msritian">GitHub</a>
-          <a class="btn" href="https://www.linkedin.com/in/shivam-mittal-0b916716b/">LinkedIn</a>
+  <header class="header">
+    <div class="container header-inner">
+      <div class="profile-mini">
+        <img id="avatar" class="avatar small" src="assets/avatar-placeholder.svg" alt="Avatar" />
+        <div>
+          <div id="name" class="name">Shivam Mittal</div>
+          <div id="mini-location" class="muted small"></div>
         </div>
       </div>
-      <figure>
-        <div class="stage">
-          <video id="motions" src="assets/media/gauss-stack.mp4" poster="assets/media/gauss-stack.jpg" width="768" height="768" muted loop playsinline preload="metadata" aria-label="Nine robot arms moving from the same start to the same goal along different paths"></video>
-          <span>Motion planner</span>
+      <nav class="top-nav">
+        <a href="#timeline">Timeline</a>
+        <a href="#contact">Contact</a>
+        <a href="/research/">Research</a>
+      </nav>
+      <div class="top-social" id="top-social"></div>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-photo">
+          <img id="hero-avatar" src="assets/avatar-placeholder.svg" alt="Profile" />
         </div>
-        <div class="controls">
-          <button id="play" type="button">Play</button>
-          <label class="scrub" for="scrub" style="display:flex;font-weight:400">Start <input id="scrub" type="range" min="0" max="100" step="0.5" value="0" aria-label="Position between start and goal"> Goal</label>
-          <button type="button" data-task="stack" aria-pressed="true">Stack</button>
-          <button type="button" data-task="pick" aria-pressed="false">Pick</button>
+        <div class="hero-quote">
+          <blockquote id="hero-quote-text"></blockquote>
+          <p id="tagline" class="muted"></p>
+          <div id="hero-summary" class="hero-summary"></div>
+          <div id="availability" class="notice" aria-live="polite"></div>
+          <div id="resume-note" class="inline-note"></div>
+          <p id="location" class="muted small"></p>
+          <div class="hero-cta">
+            <a class="btn ghost" href="/research/">Research</a>
+          </div>
         </div>
-        <figcaption>One start, one goal, many ways to get there. Eight of these motions were generated by the model I built for <a href="#gaussbridge">GaussBridge</a>.</figcaption>
-      </figure>
-    </div>
-  </div>
-</header>
-
-<main>
-<section class="band" id="research">
-  <div class="wrap">
-    <h2>Research</h2>
-    <p class="intro">How can a robot imagine what happens next, know when that imagination is wrong, and act well with only a partial view of the world?</p>
-
-    <article class="work" id="gaussbridge">
-      <figure>
-        <img src="assets/media/gauss-teaser.webp" width="1141" height="396" loading="lazy" alt="Three generated motions of a robot stacking a red cube on a green one, shown from the wrist camera from start to end, with depth, part labels and optical flow">
-        <figcaption>Three generated motions for the same start and end, with the depth, part labels and optical flow that come with every frame.</figcaption>
-        <p class="bars-title">Robot policy success on PickCube</p>
-        <dl class="bars">
-          <dt>10 real demonstrations <b>2%</b></dt><dd style="--w:2%"><i></i></dd>
-          <dt class="us">10 real + 100 generated by our model <b>82%</b></dt><dd style="--w:82%"><i></i></dd>
-          <dt>10 real + 100 from a motion planner <b>81%</b></dt><dd style="--w:81%"><i></i></dd>
-          <dt>100 real demonstrations <b>80%</b></dt><dd style="--w:80%"><i></i></dd>
-        </dl>
-      </figure>
-      <div>
-        <h3>GaussBridge: many possible motions between two snapshots</h3>
-        <p>Given images of a scene before and after something happened, GaussBridge generates many realistic ways it could have happened. Each result is a full 3D world at every time step, so it can be rendered from any camera.</p>
-        <p>I built the motion model: a flow-matching transformer that generates the path of every moving part with the start and end held fixed, plus its training, sampling and evaluation.</p>
-        <p>Its motions are useful as training data. Added to 10 real demonstrations, 100 of them work as well as 100 from a motion planner. StackCube is harder, and there the planner’s data is still better.</p>
-        <p class="who">With Aditya Kumar and Amogh Dixit. Fall 2026.</p>
-        <p class="links"><a href="https://github.com/msritian/4D-GuassBridge">Code</a><a href="https://github.com/msritian/4D-GuassBridge/blob/main/report/main.pdf">Report</a></p>
       </div>
-    </article>
+    </section>
 
-    <article class="work" id="world-models">
-      <div class="plate">
-        <p class="bars-title">How well each method spots a hallucinated step</p>
-        <p class="note">AUROC over 11 trained robots. 0.5 is guessing, 1.0 is perfect.</p>
-        <dl class="bars">
-          <dt class="us">Ours, no extra models <b>0.815</b></dt><dd style="--w:81.5%"><i></i></dd>
-          <dt>MOBILE-style, 4 extra models <b>0.685</b></dt><dd style="--w:68.5%"><i></i></dd>
-          <dt>Dynamics ensemble, 4 extra models <b>0.673</b></dt><dd style="--w:67.3%"><i></i></dd>
-          <dt>Critic disagreement, no extra models <b>0.636</b></dt><dd style="--w:63.6%"><i></i></dd>
-          <dt>ELVIS-style, no extra models <b>0.413</b></dt><dd style="--w:41.3%"><i></i></dd>
-        </dl>
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-head"><h2>Education</h2></div>
+        <ul id="education-list" class="list"></ul>
       </div>
-      <div>
-        <h3>Hallucination-resistant latent world models</h3>
-        <p>A robot that plans with a learned world model can be fooled by its own imagination: the model pictures the object already at the goal, and the planner believes it.</p>
-        <p>The agent’s own critic can catch this. If an imagined step breaks the Bellman equation, the value jumps with no reward to explain it, and that step is probably wrong. Checking for this beats ensemble methods that need four extra models.</p>
-        <p class="who">Ongoing. Built on TD-MPC2 and ManiSkill3. I’m now studying when detecting these errors leads to better control.</p>
-        <p class="links"><a href="https://github.com/msritian/Hallucination-Resistant-Latent-World-Models">Code</a><a href="https://github.com/msritian/Hallucination-Resistant-Latent-World-Models/blob/main/docs/meeting/research_summary.md">Research summary</a></p>
+    </section>
+
+    <section id="timeline" class="section">
+      <div class="container">
+        <div class="section-head"><h2>Timeline</h2></div>
+        <ul id="timeline-list" class="timeline"></ul>
       </div>
-    </article>
+    </section>
 
-    <article class="work" id="person-following">
-      <figure>
-        <video class="clip" src="assets/media/k1-follow.mp4" poster="assets/media/k1-follow.jpg" width="1280" height="360" muted loop playsinline preload="none" aria-label="A small humanoid robot follows a person down a hospital corridor, from behind and from its own camera"></video>
-        <button class="toggle" type="button">Play</button>
-        <figcaption>The Booster K1 following its target through a simulated hospital: chase view on the left, the robot’s own camera on the right.</figcaption>
-        <p class="bars-title">Switches to the wrong person, per 60-second episode</p>
-        <dl class="bars">
-          <dt>Tracker ID only <b>2.33</b></dt><dd style="--w:100%"><i></i></dd>
-          <dt>Appearance memory, always updated <b>0.55</b></dt><dd style="--w:23.6%"><i></i></dd>
-          <dt class="us">Appearance memory, gated (ours) <b>0.10</b></dt><dd style="--w:4.3%"><i></i></dd>
-        </dl>
-      </figure>
-      <div>
-        <h3>A humanoid that follows one person through a crowd</h3>
-        <p>The robot walks on its own learned policy, keeps the right person in view, avoids furniture and other people, and searches when the person disappears around a corner.</p>
-        <p>It remembers what its target looks like, but only updates that memory when it is safe to, so someone in a similar shirt can’t take over. When it loses the person, searching where they were heading finds them 75% of the time, against 40% for stopping to scan.</p>
-        <p class="who">Ongoing, in simulation with Isaac Sim and Isaac Lab.</p>
-        <p class="links"><a href="https://github.com/msritian/Robot-locomotion-social-navigation">Code and videos</a></p>
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head"><h2>Get in Touch</h2></div>
+        <div class="contact-grid">
+          <div class="contact-left">
+            <h3>Connect With Me</h3>
+            <div id="contact-links" class="contact-links"></div>
+            <div class="location">
+              <span id="contact-location" class="muted"></span>
+            </div>
+          </div>
+          <div class="contact-right">
+            <h3>Send a Message</h3>
+            <form id="contact-form" class="contact-form" method="POST" action="https://formsubmit.co/smittal39@wisc.edu">
+              <!-- FormSubmit config -->
+              <input type="hidden" name="_subject" value="New message from portfolio website" />
+              <input type="hidden" name="_template" value="table" />
+              <input type="hidden" name="_captcha" value="false" />
+              <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+              <input type="hidden" name="_next" value="https://msritian.github.io/#contact" />
+              <label>
+                <span class="label">Name</span>
+                <input id="cf-name" name="name" type="text" class="input" placeholder="Your name" required />
+              </label>
+              <label>
+                <span class="label">Email</span>
+                <input id="cf-email" name="email" type="email" class="input" placeholder="you@example.com" required />
+              </label>
+              <label>
+                <span class="label">Message</span>
+                <textarea id="cf-message" name="message" rows="5" class="textarea" placeholder="Your message..." required></textarea>
+              </label>
+              <button type="submit" class="btn">Send Message</button>
+            </form>
+          </div>
+        </div>
       </div>
-    </article>
+    </section>
 
-    <article class="work" id="fall-recovery">
-      <figure>
-        <video class="clip" src="assets/media/ant-recovery.mp4" poster="assets/media/ant-recovery.jpg" width="640" height="480" muted loop playsinline preload="none" aria-label="A four-legged simulated robot gets back on its feet after falls on flat ground, bumps, slopes and rubble"></video>
-        <button class="toggle" type="button">Play</button>
-        <figcaption>One policy recovering from falls on flat ground, bumps, a slope and rubble it never saw in training.</figcaption>
-      </figure>
-      <div>
-        <h3>Teaching a legged robot to get back up</h3>
-        <p>A robot that can’t stand up after a fall needs a person to come and help it. I built a fall-recovery environment for the MuJoCo Ant with rough terrain, random physics and shoves, then trained five policies each with SAC and PPO.</p>
-        <dl class="bars">
-          <dt class="us">SAC, 1M steps <b>99%</b></dt><dd style="--w:99%"><i></i></dd>
-          <dt>PPO, 5M steps <b>17%</b></dt><dd style="--w:17%"><i></i></dd>
-        </dl>
-        <p class="note">Recovery rate over 500 new test episodes.</p>
-        <p>The policies also handle ice and 3 m drops. They mostly fail with two dead legs or very weak motors.</p>
-        <p class="links"><a href="https://github.com/msritian/robot-recovery">Code</a><a href="https://github.com/msritian/robot-recovery/blob/main/report/report.pdf">Report</a></p>
-      </div>
-    </article>
-  </div>
-</section>
+    <footer class="footer">
+      <div class="container">© <span id="year"></span> <span id="footer-name">Shivam Mittal</span></div>
+    </footer>
+  </main>
 
-<section class="band more" id="projects">
-  <div class="wrap">
-    <h2>Language, vision and efficiency</h2>
-    <ul>
-      <li>
-        <h3>SparseZip</h3>
-        <p>Vision-language models spend most of their time on image tokens they don’t need. SparseZip keeps the ones that matter for the question and merges the rest, with no training.</p>
-        <p class="bars-title">Latency saved over LLaVA-1.5</p>
-        <dl class="bars">
-          <dt class="us">MME <b>36%</b></dt><dd style="--w:36.2%"><i></i></dd>
-          <dt class="us">POPE <b>19%</b></dt><dd style="--w:19.2%"><i></i></dd>
-          <dt class="us">DocVQA <b>11%</b></dt><dd style="--w:11%"><i></i></dd>
-        </dl>
-        <p class="note">POPE accuracy goes from 85.7% to 83.7%.</p>
-        <p class="who">With Alexander Geppert, Qinxinghao Chen and Najib Akram Maheen Aboobacker.</p>
-        <p class="links"><a href="https://github.com/msritian/VisionZip-exp">Code</a><a href="https://drive.google.com/file/d/1vT8eoPMsxyjswNRG53QoFUprbrldSyJ8/view">Report</a><a href="https://medium.com/@mittalshivam003/sparsezip-making-vision-language-models-faster-without-losing-intelligence-d5a4197001f9">Blog post</a></p>
-      </li>
-      <li>
-        <h3>Diffusion language models for code</h3>
-        <p>Can a model that writes code by denoising compete with one that writes left to right? At 0.5B parameters it passes more tests, and combining the two beats a 3B model.</p>
-        <p class="bars-title">HumanEval-Infill, tests passed</p>
-        <dl class="bars">
-          <dt class="us">Diffusion + autoregressive, 2 × 0.5B <b>80.5%</b></dt><dd style="--w:80.5%"><i></i></dd>
-          <dt>Open-dCoder, diffusion, 0.5B <b>76.5%</b></dt><dd style="--w:76.5%"><i></i></dd>
-          <dt>StarCoder2, 3B <b>75.6%</b></dt><dd style="--w:75.6%"><i></i></dd>
-          <dt>Qwen2.5-Coder, 0.5B <b>74.2%</b></dt><dd style="--w:74.2%"><i></i></dd>
-        </dl>
-        <p class="note">On exact-match infilling, Qwen 0.5B is still ahead (64.9% against 56.0%).</p>
-        <p class="who">With Gaurav Batra, Grant Waldow, Sujan Reddy and Arshad Aslam Kazi.</p>
-        <p class="links"><a href="https://github.com/msritian/Diffusion-Language-Models">Code</a><a href="assets/diffusion-code-infilling-report.pdf">Report</a></p>
-      </li>
-      <li>
-        <h3>Vision-language models as market traders</h3>
-        <p>A simulator that tests whether AI agents can trade real prediction markets day by day, reading news and price charts without ever seeing the future. It is the testbed for post-training with reinforcement learning.</p>
-        <p class="links"><a href="https://github.com/msritian/Research-Lookahead-AI">Code</a></p>
-      </li>
-      <li>
-        <h3>Single Photon Challenge</h3>
-        <p>Rebuilding one clean image from 1,024 noisy binary frames of a moving scene. We aligned the frames for motion, then restored detail with a conditional diffusion model, and compared against ConvLSTM and GAN approaches.</p>
-        <p class="who">With Elisavet Erkekoglou, Alexander Geppert and Ishita Kakkar.</p>
-        <p class="links"><a href="https://sites.google.com/wisc.edu/computer-vision-spc/home">Project site</a></p>
-      </li>
-      <li>
-        <h3>What walking policies know about hidden physics</h3>
-        <p>In progress. Whether legged-robot policies sense things they can’t observe directly, whether they act on it, and why they fall.</p>
-      </li>
-      <li>
-        <h3>Personalized video retrieval</h3>
-        <p>In progress. Learning multimodal embeddings that adapt to a person, to find the segments of a video that matter to them.</p>
-      </li>
-    </ul>
-  </div>
-</section>
-
-<section class="band" id="timeline">
-  <div class="wrap">
-    <h2>Experience</h2>
-    <ol class="jobs">
-      <li>
-        <div><h3>Qualcomm</h3><p class="meta">Machine Learning Intern, Autonomous Driving R&amp;D<br>San Diego, June – Aug 2026</p></div>
-        <ul>
-          <li>Built agentic inference and inference-optimization pipelines for the vision-language-action models behind driver assistance.</li>
-          <li>Built agentic Sim2Real simulation environments for autonomous driving.</li>
-        </ul>
-      </li>
-      <li>
-        <div><h3>University of Wisconsin–Madison</h3><p class="meta">Graduate Teaching Assistant<br>Madison, Aug 2025 – present</p></div>
-        <ul>
-          <li>Head TA for CS540, Introduction to Artificial Intelligence, through May 2026. Now TA for Data Science Programming I.</li>
-          <li>Write assignments, run labs and hold office hours.</li>
-        </ul>
-      </li>
-      <li>
-        <div><h3>ZS Associates</h3><p class="meta">Senior AI Software Engineer<br>Bengaluru, June 2024 – Aug 2025</p></div>
-        <ul>
-          <li>Led multi-agent, multimodal AI products used by thousands of people across more than three industries.</li>
-          <li>Shipped text-and-vision agents with agentic retrieval that improved response accuracy by 30%.</li>
-          <li>Built a knowledge-graph method for document question answering, 20% more accurate than RAG agents.</li>
-          <li>Deployed local language models with sub-second latency for clients whose data couldn’t leave their systems.</li>
-        </ul>
-      </li>
-      <li>
-        <div><h3>Iron Mountain</h3><p class="meta">Senior AI Software Engineer<br>Bengaluru, Oct 2022 – May 2024</p></div>
-        <ul>
-          <li>Built document-processing AI that reached 99% data extraction accuracy across industries.</li>
-          <li>Trained a general signature detector to 98% accuracy using synthetic signatures.</li>
-          <li>Fine-tuned language and multimodal models on domain documents for a 15% gain, and shipped document question answering to more than 10 clients.</li>
-        </ul>
-      </li>
-      <li>
-        <div><h3>TensorIoT</h3><p class="meta">Machine Learning Software Engineer<br>Bengaluru, Oct 2021 – Oct 2022</p></div>
-        <ul>
-          <li>Detected 15 kinds of wall paint defect at 98% accuracy, and forecast employee attrition at 97%.</li>
-          <li>Built an A/B testing and deployment pipeline for machine learning on AWS, a customer journey tracker and a custom Alexa skill.</li>
-        </ul>
-      </li>
-      <li>
-        <div><h3>ABB</h3><p class="meta">Computer Vision and AR/VR Researcher<br>Bengaluru, Jan – Sept 2021</p></div>
-        <ul><li>Developed AI visual inspection for robotics manufacturing lines, improving defect detection and reducing manual work.</li></ul>
-      </li>
-      <li>
-        <div><h3>Vijna Labs</h3><p class="meta">Artificial Intelligence Intern<br>Bengaluru, July – Aug 2018</p></div>
-        <ul><li>Worked on real-time object detection and image processing.</li></ul>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<section class="band rule" id="education">
-  <div class="wrap two">
-    <div>
-      <h2>Education</h2>
-      <ul>
-        <li><h3>University of Wisconsin–Madison</h3><p>M.S. in Computer Science (Research), 4.0/4.0. Aug 2025 – May 2027.</p><p>Foundation models, advanced reinforcement learning, 3D deep learning, computer vision, NLP, distributed systems and high performance computing.</p></li>
-        <li><h3>M.S. Ramaiah Institute of Technology</h3><p>B.E. in Electrical and Electronics Engineering, 8.79/10. Aug 2016 – Aug 2020.</p></li>
-      </ul>
-    </div>
-    <div>
-      <h2>Patent, builds and awards</h2>
-      <ul>
-        <li><h3>U.S. patent, pending</h3><p>Inventor. A generative AI agent for document processing that routes each document by use case.</p></li>
-        <li><h3>Self-driving electric vehicle</h3><p>Lane detection at 90% accuracy on an NVIDIA Jetson Nano. <a href="https://github.com/msritian/Driverless-Electric-vehicle">Code</a></p></li>
-        <li><h3>Formula electric race car</h3><p>Led the team that designed and built it, and won first place in Formula competitions.</p></li>
-        <li><h3>SellinSeconds</h3><p>A hackathon-built campus marketplace where students buy, sell and help deliver. <a href="https://github.com/msritian/SellinSeconds">Code</a></p></li>
-        <li><h3>Awards</h3><p>Winner of the Iron Mountain AI hackathon with best engineering design, leading a team of three. Top Performer of the Year, Project Champion, InGenius Award and Employee of the Month.</p></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="band rule" id="skills">
-  <div class="wrap">
-    <h2>Tools I use</h2>
-    <dl class="two" style="row-gap:0">
-      <div><dt>Models and learning</dt><dd>PyTorch, TensorFlow, Hugging Face, reinforcement learning, diffusion models, LLM fine-tuning, OpenCV</dd></div>
-      <div><dt>Robotics and 3D</dt><dd>Sim2Real, Gaussian splatting, 3D reconstruction, vision-language-action models, Isaac Lab, ManiSkill, MuJoCo</dd></div>
-      <div><dt>Agents and inference</dt><dd>vLLM, LangGraph, LangChain, LiteLLM, Langfuse, retrieval, Apache AGE</dd></div>
-      <div><dt>Systems</dt><dd>Python, C++, GPU programming, FastAPI, MySQL, Docker, Kubernetes, AWS, GCP, Azure</dd></div>
-    </dl>
-  </div>
-</section>
-</main>
-
-<section class="band contact" id="contact">
-  <div class="wrap two">
-    <div>
-      <h2>Let’s talk about robots, world models or a role.</h2>
-      <a class="mail" href="mailto:smittal39@wisc.edu">smittal39@wisc.edu</a>
-      <p class="links"><a href="https://www.linkedin.com/in/shivam-mittal-0b916716b/">LinkedIn</a><a href="https://github.com/msritian">GitHub</a><a href="https://medium.com/@mittalshivam003">Medium</a></p>
-      <img src="assets/shivam-mittal.jpg" width="460" height="460" loading="lazy" alt="Shivam Mittal">
-    </div>
-    <form method="POST" action="https://formsubmit.co/smittal39@wisc.edu">
-      <input type="hidden" name="_subject" value="New message from portfolio website">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_next" value="https://msritian.github.io/#contact">
-      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <label for="cf-name">Name<input id="cf-name" name="name" autocomplete="name" required></label>
-      <label for="cf-email">Email<input id="cf-email" name="email" type="email" autocomplete="email" required></label>
-      <label for="cf-message">Message<textarea id="cf-message" name="message" required></textarea></label>
-      <button class="btn solid" type="submit">Send message</button>
-    </form>
-  </div>
-</section>
-
-<footer><div class="wrap"><span>© <span id="year">2026</span> Shivam Mittal</span><span>Madison, Wisconsin</span></div></footer>
-<script src="main.js"></script>
+  <script src="scripts/main.js" defer></script>
 </body>
 </html>
