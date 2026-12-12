@@ -2,130 +2,110 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <title>Shivam Mittal — Portfolio</title>
+  <title>Shivam Mittal</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Personal site — works and ongoing reading." />
+  <meta name="description" content="Shivam Mittal is a computer science master's student at UW–Madison working on world models, robot learning, and faster vision and language models." />
   <meta name="color-scheme" content="light dark" />
-  <meta property="og:title" content="Shivam Mittal — Portfolio" />
-  <meta property="og:description" content="Works and ongoing reading." />
+  <link rel="canonical" href="https://msritian.github.io/" />
+  <meta property="og:title" content="Shivam Mittal" />
+  <meta property="og:description" content="World models, robot learning, and faster vision and language models." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://msritian.github.io" />
-  <meta property="og:image" content="assets/og-image.png" />
+  <meta property="og:url" content="https://msritian.github.io/" />
+  <meta property="og:image" content="https://msritian.github.io/assets/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-  <link rel="preload" as="fetch" href="data/profile.json" crossorigin="anonymous" />
+  <link rel="preload" as="fetch" href="data/about.json" crossorigin="anonymous" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="header">
     <div class="container header-inner">
       <div class="profile-mini">
-        <img id="avatar" class="avatar small" src="assets/avatar-placeholder.svg" alt="Avatar" />
+        <img id="avatar" class="avatar small" src="assets/avatar-placeholder.svg" alt="" />
         <div>
           <div id="name" class="name">Shivam Mittal</div>
           <div id="mini-location" class="muted small"></div>
         </div>
       </div>
-      <nav class="top-nav">
-        <a href="#timeline">Timeline</a>
+      <nav class="top-nav" aria-label="Main">
+        <a href="#timeline">Experience</a>
         <a href="#contact">Contact</a>
-        <a href="/research/">Research</a>
+        <a href="https://msritian.github.io/research/">Research</a>
       </nav>
       <div class="top-social" id="top-social"></div>
     </div>
   </header>
 
-  <main>
+  <main id="top">
     <section id="hero" class="hero">
       <div class="container hero-inner">
         <div class="hero-photo">
-          <img id="hero-avatar" src="assets/avatar-placeholder.svg" alt="Profile" />
+          <img id="hero-avatar" src="assets/avatar-placeholder.svg" alt="Shivam Mittal" />
         </div>
         <div class="hero-quote">
-          <blockquote id="hero-quote-text"></blockquote>
+          <h1 id="hero-quote-text"></h1>
           <p id="tagline" class="muted"></p>
           <div id="hero-summary" class="hero-summary"></div>
           <div id="availability" class="notice" aria-live="polite"></div>
           <div id="resume-note" class="inline-note"></div>
           <p id="location" class="muted small"></p>
           <div class="hero-cta">
-            <a class="btn ghost" href="/research/">Research</a>
+            <a class="btn ghost" href="https://msritian.github.io/research/">Research</a>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="education" class="section">
-      <div class="container">
-        <div class="section-head"><h2>Education</h2></div>
-        <ul id="education-list" class="list"></ul>
-      </div>
+    <section class="container section" id="featured">
+      <div class="section-head"><h2>Selected research</h2><a href="https://msritian.github.io/research/">See all projects</a></div>
+      <div id="featured-grid" class="featured"></div>
     </section>
 
-    <section id="timeline" class="section">
-      <div class="container">
-        <div class="section-head"><h2>Timeline</h2></div>
-        <ul id="timeline-list" class="timeline"></ul>
-      </div>
+    <section class="container section" id="education">
+      <h2>Education</h2>
+      <ol id="education-list" class="rows"></ol>
     </section>
 
-    <section id="projects" class="section">
-      <div class="container">
-        <div class="section-head"><h2>Patent, Projects &amp; Achievements</h2></div>
-        <div id="projects-grid" class="grid"></div>
-      </div>
+    <section class="container section" id="timeline">
+      <h2>Experience</h2>
+      <ol id="timeline-list" class="rows"></ol>
     </section>
 
-    <section id="skills" class="section">
-      <div class="container">
-        <div class="section-head"><h2>Technical Skills</h2></div>
-        <div id="skills-grid" class="grid"></div>
-      </div>
+    <section class="container section" id="projects">
+      <h2>Patent, projects and achievements</h2>
+      <ul id="projects-grid" class="pairs"></ul>
     </section>
 
-    <section id="contact" class="section">
-      <div class="container">
-        <div class="section-head"><h2>Get in Touch</h2></div>
-        <div class="contact-grid">
-          <div class="contact-left">
-            <h3>Connect With Me</h3>
-            <div id="contact-links" class="contact-links"></div>
-            <div class="location">
-              <span id="contact-location" class="muted"></span>
-            </div>
-          </div>
-          <div class="contact-right">
-            <h3>Send a Message</h3>
-            <form id="contact-form" class="contact-form" method="POST" action="https://formsubmit.co/smittal39@wisc.edu">
-              <!-- FormSubmit config -->
-              <input type="hidden" name="_subject" value="New message from portfolio website" />
-              <input type="hidden" name="_template" value="table" />
-              <input type="hidden" name="_captcha" value="false" />
-              <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
-              <input type="hidden" name="_next" value="https://msritian.github.io/#contact" />
-              <label>
-                <span class="label">Name</span>
-                <input id="cf-name" name="name" type="text" class="input" placeholder="Your name" required />
-              </label>
-              <label>
-                <span class="label">Email</span>
-                <input id="cf-email" name="email" type="email" class="input" placeholder="you@example.com" required />
-              </label>
-              <label>
-                <span class="label">Message</span>
-                <textarea id="cf-message" name="message" rows="5" class="textarea" placeholder="Your message..." required></textarea>
-              </label>
-              <button type="submit" class="btn">Send Message</button>
-            </form>
-          </div>
+    <section class="container section" id="skills">
+      <h2>Technical skills</h2>
+      <dl id="skills-grid" class="skills"></dl>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <h2>Get in touch</h2>
+          <p id="contact-location" class="muted"></p>
+          <div id="contact-links" class="contact-links"></div>
         </div>
+        <form id="contact-form" method="POST" action="https://formsubmit.co/smittal39@wisc.edu">
+          <!-- FormSubmit config -->
+          <input type="hidden" name="_subject" value="New message from portfolio website" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <input type="hidden" name="_next" value="https://msritian.github.io/#contact" />
+          <label for="cf-name">Name<input id="cf-name" name="name" type="text" autocomplete="name" required /></label>
+          <label for="cf-email">Email<input id="cf-email" name="email" type="email" autocomplete="email" required /></label>
+          <label for="cf-message">Message<textarea id="cf-message" name="message" rows="5" required></textarea></label>
+          <button type="submit" class="btn solid">Send message</button>
+        </form>
       </div>
     </section>
-
-    <footer class="footer">
-      <div class="container">© <span id="year"></span> <span id="footer-name">Shivam Mittal</span></div>
-    </footer>
   </main>
 
+  <footer class="container footer">© <span id="year">2026</span> Shivam Mittal</footer>
+  <noscript><p class="container">This page needs JavaScript. You can also read my <a href="assets/Shivam_Mittal_Resume.pdf">resume</a>.</p></noscript>
   <script src="scripts/main.js" defer></script>
 </body>
 </html>

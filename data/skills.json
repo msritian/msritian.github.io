@@ -1,13 +1,13 @@
 [
   {
-    "title": "Computer Science",
+    "title": "Core CS",
     "items": [
       "Data Structures",
       "Algorithms",
       "System Design",
       "Distributed Systems",
       "Microservices",
-      "OOP",
+      "OOPs",
       "SOLID",
       "High Performance Computing"
     ]
@@ -17,36 +17,49 @@
     "items": [
       "Python",
       "C++",
+      "PyTorch",
+      "JAX",
+      "TensorFlow",
       "MySQL",
       "Cypher",
-      "API design",
+      "API Design",
       "Git",
       "FastAPI",
       "Apache AGE",
-      "GPU Programming"
+      "GPU Programming (CUDA)",
+      "OpenMP"
     ]
   },
   {
     "title": "AI/ML",
     "items": [
-      "Reinforcement Learning",
+      "Machine Learning",
+      "Deep Learning",
       "Computer Vision",
-      "NLP",
-      "Neural Networks",
-      "PyTorch",
-      "JAX",
-      "scikit-learn",
-      "XGBoost",
-      "YOLO",
+      "Natural Language Processing",
+      "Reinforcement Learning (PPO, SAC, GRPO)",
       "OpenCV",
-      "Stable Diffusion",
-      "TensorFlow",
       "Diffusion Models",
-      "3D Reconstruction",
-      "Gaussian Splatting",
+      "Stable Diffusion",
+      "YOLO",
+      "scikit-learn",
+      "XGBoost"
+    ]
+  },
+  {
+    "title": "Robotics & Simulation",
+    "items": [
+      "ManiSkill",
+      "MuJoCo",
+      "Isaac Sim",
+      "Isaac Lab",
+      "TD-MPC2",
+      "LeRobot",
       "Sim2Real",
       "Physical AI",
-      "Robotics Foundation Models"
+      "Robotics Foundation Models",
+      "Gaussian Splatting",
+      "3D Reconstruction"
     ]
   },
   {
@@ -60,9 +73,13 @@
       "Hugging Face",
       "Transformers",
       "LLM Finetuning",
-      "Efficient Model Inference",
+      "Efficient Inference",
       "Agentic Orchestration",
-      "RAG/GraphRAG",
+      "RAG",
+      "GraphRAG",
+      "Tool Use",
+      "Model Context Protocol (MCP)",
+      "OpenAI and Claude APIs",
       "LLMOps"
     ]
   },
@@ -78,7 +95,8 @@
       "GitLab",
       "vLLM",
       "Langfuse",
-      "LiteLLM"
+      "LiteLLM",
+      "Slurm"
     ]
   }
 ]

@@ -19,5 +19,52 @@
     "headline": "I am actively looking for full-time positions starting in 2027 on Machine Learning, Deep Learning, Agentic AI, Multimodal AI, Foundation Models, Robotics, Software Engineering, and Forward Deployed Engineering (FDE) in the US!",
     "cta": "Feel free to send me an email if there’s a match :)"
   },
-  "resumeVersion": "2026-12-12"
+  "resumeVersion": "2026-12-12",
+  "featured": [
+    {
+      "title": "GaussBridge",
+      "href": "https://msritian.github.io/research/#gaussbridge",
+      "text": "Generates many robot motions from one start to one goal.",
+      "stat": "2% → 82%",
+      "statLabel": "robot policy success with 100 generated motions",
+      "video": "assets/media/gaussbridge.mp4",
+      "poster": "assets/media/gaussbridge.jpg",
+      "alt": "Four robot arms stacking a red cube on a green one, each along a different path"
+    },
+    {
+      "title": "World model hallucination",
+      "href": "https://msritian.github.io/research/#hallucination",
+      "text": "A robot's own critic tells it when its imagined future is wrong.",
+      "stat": "0.815 AUROC",
+      "statLabel": "with no extra models, against 0.760 for an ensemble",
+      "chart": {
+        "title": "Detecting wrong steps",
+        "bars": [
+          {
+            "label": "Ours",
+            "value": 0.815,
+            "ours": true
+          },
+          {
+            "label": "Learned ensemble",
+            "value": 0.76
+          },
+          {
+            "label": "Dynamics ensemble",
+            "value": 0.673
+          }
+        ]
+      }
+    },
+    {
+      "title": "Humanoid person following",
+      "href": "https://msritian.github.io/research/#person-following",
+      "text": "Follows one person through a crowd, past look-alikes.",
+      "stat": "2.33 → 0.10",
+      "statLabel": "switches to the wrong person per minute",
+      "video": "assets/media/humanoid.mp4",
+      "poster": "assets/media/humanoid.jpg",
+      "alt": "A small humanoid robot follows a person down a hospital corridor"
+    }
+  ]
 }

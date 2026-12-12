@@ -1,22 +1,18 @@
-# Shivam Mittal — Personal Site
+# msritian.github.io
 
-Two-column, left-sticky sidebar portfolio. Content is JSON-driven. No build step.
+Personal site of Shivam Mittal: https://msritian.github.io/
 
-## Local preview
-- Open `index.html` in your browser.
+A static page with no build step. Pushing to `main` publishes it through GitHub Pages. The research page lives in the
+separate `research` repository.
 
-## Update content
-- Edit JSON in `data/`:
-  - `profile.json` — name, tagline, bio, links, contact
-  - `about.json` — location, resume link
-  - `timeline.json` — work/experience timeline
-  - `education.json` — education history
-  - `skills.json` — grouped skills
-  - `projects.json` — projects and achievements
-  - `works.json` — projects with tags and years
-  - `reading.json` — ongoing readings with status and notes
+| File | What it holds |
+|---|---|
+| `data/about.json` | Headline, tags, roles wanted, resume link and featured research |
+| `data/education.json`, `data/timeline.json` | Education and experience |
+| `data/projects.json`, `data/skills.json` | Patent, projects, awards and skills |
+| `data/profile.json` | Photo, links and contact details |
 
-## Deploy on GitHub Pages
+To update the resume, add the new PDF to `assets/`, replace `assets/Shivam_Mittal_Resume.pdf` with the same file, and
+change `resume` and `resumeVersion` in `data/about.json`.
 
-User Site (this repo must be named `msritian.github.io`). GitHub serves from root.
-Alternatively, use the included GitHub Actions workflow; push to `main` to deploy.
+Preview with `python3 -m http.server`, then open http://localhost:8000.
