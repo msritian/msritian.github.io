@@ -1,6 +1,6 @@
 {
   "location": "Madison, WI, USA",
-  "resume": "assets/Shivam_Mittal_Resume_2026-03-19.pdf",
+  "resume": "assets/Shivam_Mittal_Resume_2026-11-24.pdf",
   "quote": "Building Intelligent Systems for Real-World Impact",
   "summary": [
     "MSCS @ UW–Madison",
@@ -10,13 +10,14 @@
     "Deep Learning",
     "Reinforcement Learning",
     "Computer Vision",
+    "Robotics & Physical AI",
+    "World Models",
     "Software Engineering",
-    "Open to Summer & Fall '26 Internships/Co-ops"
-  ]
-  ,
+    "Open to Full-time '27"
+  ],
   "availability": {
-    "headline": "I am actively looking for internship/Co-op positions for Summer and Fall 2026 on Machine Learning, Deep Learning, Agentic AI, Multimodal AI, Foundation Models, and Software Engineering in the US!",
+    "headline": "I am actively looking for full-time positions starting in 2027 on Machine Learning, Deep Learning, Agentic AI, Multimodal AI, Foundation Models, Robotics, and Software Engineering in the US!",
     "cta": "Feel free to send me an email if there’s a match :)"
   },
-  "resumeVersion": "2026-03-19"
+  "resumeVersion": "2026-11-24"
 }

@@ -1,13 +1,25 @@
 [
   {
-    "company": "Graduate Head Teaching Assistant — University of Wisconsin–Madison, Computer Science (Part-time)",
+    "company": "Graduate Teaching Assistant — University of Wisconsin–Madison, Computer Science (Part-time)",
     "role": "",
     "location": "Madison, WI, USA",
     "dates": "Aug 2025 – Present",
-    "sort": 202508,
+    "sort": 202608,
     "highlights": [
-      "Assist in teaching CS540 - Introduction to Artificial Intelligence, focusing on Deep learning, Natural language processing (NLP), and Probability",
-      "Create homework assignments, hold office hours, support students with concepts related to Machine learning and AI."
+      "Head TA, CS540 - Introduction to Artificial Intelligence (Aug 2025 – May 2026), covering Deep Learning, NLP, and Probability.",
+      "TA, Data Science Programming I (Aug 2026 – Present), covering Python, data analysis, and visualization.",
+      "Create assignments, hold office hours and labs, and support students with ML, AI, Data Science and programming concepts."
+    ]
+  },
+  {
+    "company": "Qualcomm",
+    "role": "Machine Learning Intern, Autonomous Driving R&D",
+    "location": "San Diego, CA, USA",
+    "dates": "Jun 2026 – Aug 2026",
+    "sort": 202606,
+    "highlights": [
+      "Built agentic inference and inference optimization pipelines for Vision-Language-Action (VLA) models supporting ADAS.",
+      "Built agentic Sim2Real simulation environments for autonomous driving."
     ]
   },
   {
@@ -17,7 +29,7 @@
     "dates": "Jun 2024 – Aug 2025",
     "sort": 202406,
     "highlights": [
-      "Designed and deployed production-ready Generative AI multimodal agents with advanced text and vision capabilities leveraging Retrieval-Augmented Generation (RAG) improving response accuracy by 30%.",
+      "Designed and deployed production-ready Generative AI multimodal agents with advanced text and vision capabilities leveraging Agentic Retrieval-Augmented Generation (RAG) improving response accuracy by 30%.",
       "Built GraphRAG, a knowledge graph algorithm for document QA, achieving 20% higher accuracy than RAG agents.",
       "Led multimodal, scalable Multi-Agent AI SaaS applications deployed across 3+ industries with thousands of users.",
       "Specialized in deploying local LLMs with sub-second latency, 100% data privacy compliance for client-facing projects."
@@ -53,7 +65,7 @@
   },
   {
     "company": "ABB",
-    "role": "Computer Vision Researcher",
+    "role": "Computer Vision and AR/VR Researcher",
     "location": "Bengaluru, India",
     "dates": "Jan 2021 – Sep 2021",
     "sort": 202101,

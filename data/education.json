@@ -1,21 +1,23 @@
 [
   {
     "school": "University of Wisconsin–Madison",
-    "degree": "Master of Science (M.S.) in Computer Science",
+    "degree": "Master of Science (M.S.) in Computer Science, Research",
     "location": "Madison, WI, USA",
     "dates": "Aug 2025 – May 2027",
     "tags": [
-  "Advanced Natural Language Processing",
+      "Advanced Natural Language Processing",
       "Machine Learning",
       "Foundation Models",
-      "Reinforcement Learning",
+      "Computer Vision",
+      "3D Deep Learning",
+      "Advanced Reinforcement Learning",
       "High Performance Computing",
       "Distributed Systems",
-  "Operating Systems",
+      "Operating Systems",
       "System Design",
-      "AI Agents",
-      "Research"
-    ]
+      "AI Agents"
+    ],
+    "gpa": "4.0/4.0"
   },
   {
     "school": "M.S. Ramaiah Institute of Technology",
